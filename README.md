@@ -9,7 +9,7 @@ The 3D face model of an individual includes a rich level of information useful i
 
 Please cite Remote3D in your publications if it helps your research.
 The following is a [BibTeX](http://www.bibtex.org/) and plaintext reference for our
-[Papper](http://).
+[Paper](http://).
 
 ```
 @techreport{Remote3D,
