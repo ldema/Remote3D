@@ -12,9 +12,9 @@ The following is a [BibTeX](http://www.bibtex.org/) and plaintext reference for 
 [Paper](http://).
 
 ```
-@techreport{Remote3D,
+@Remote3D{Remote3D2021,
   title={Remote 3D Face Reconstruction by Means of Autonomous Unmanned Aerial Vehicles},
-  author={Andrea F. Abatea, Luigi De Maioa, Riccardo Distasia, Fabio Narduccia},
+  author={Andrea F. Abate, Luigi De Maio, Riccardo Distasi, Fabio Narducci},
   year={2021},
   institution={Dept. of Computer Science, University of Salerno, Salerno, Italy},
 }
