@@ -1,21 +1,8 @@
 # Remote 3D Face Reconstruction by Means of Autonomous Unmanned Aerial Vehicles
 
-##  <div id="banner" style="overflow: hidden;justify-content:space-around;">
-    <div class="" style="max-width: 20%;max-height: 20%;display: inline-block;">
-        <img src="https://github.com/ldema/Remote3D/blob/main/imgs/Subject04_1k.png">
-    </div>
+##  <img src="https://github.com/ldema/Remote3D/blob/main/imgs/Subject04_1k.png" width="425"/> 
+    <img src="https://github.com/ldema/Remote3D/blob/main/imgs/Subject04_4k.png"/> 
 
-    <div class="" style="max-width: 100%;max-height: 100%;display: inline-block;">
-        <img src="https://github.com/ldema/Remote3D/blob/main/imgs/Subject04_4k.png">
-    </div>
-
-    <div class="" style="max-width: 20%;max-height: 20%;display: inline-block;">
-        <img src="https://github.com/ldema/Remote3D/blob/main/imgs/Subject04_halfbody.png">
-    </div>
-    <div class="" style="max-width: 20%;max-height: 20%;display: inline-block;">
-        <img src="https://github.com/ldema/Remote3D/blob/main/imgs/FigDroneSimulator.png">
-    </div>
-    </div>
 
 ## Abstract
 The 3D face model of an individual includes a rich level of information useful in many applicationscenarios.  Currently, the 3D reconstruction from images is obtained through multiple acquisitions atdifferent distances and angles in a controlled environment.   ”In the wild” conditions,  or in case ofinadequate acquisition systems, the 3D reconstruction becomes a strongly error-prone problem.  Thispaper illustrates a system that creates 3D face models from images taken by unmanned aerial vehiclesin  a  completely  automatic  way.   The  proposed  method  is  adaptive,  dynamic,  and  contactless.   Nohuman intervention is required for image acquisition. Experimental results obtained by comparing theideal 3D reconstructions, obtained in controlled and cooperative conditions, with those obtained bythe drone during flight at different resolutions show the high overlapping of the models reconstructedand a low co-registration error.  Given the free mobility of the UAVs, the system is suitable, amongothers, for biometric applications and open-air access control over large areas
