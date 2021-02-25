@@ -1,7 +1,6 @@
 # Remote 3D Face Reconstruction by Means of Autonomous Unmanned Aerial Vehicles
 
-##  <img src="https://github.com/ldema/Remote3D/blob/main/imgs/Subject04_1k.png" width="425"/> 
-    <img src="https://github.com/ldema/Remote3D/blob/main/imgs/Subject04_4k.png"/> 
+##  <img src="https://github.com/ldema/Remote3D/blob/main/imgs/Subject04_1k.png" width="425"/> <img src="https://github.com/ldema/Remote3D/blob/main/imgs/Subject04_4k.png"/> 
 
 
 ## Abstract
