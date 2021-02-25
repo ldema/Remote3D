@@ -8,7 +8,8 @@ UAV, Biometrics, Autonomous Flight, 3D Face Reconstruction, Human Computer Inter
 # Prerequisites
 
 ## Hardware
-Acquisition Devices:The hardware used is not particularlyhigh-end. The most exotic item is a DJI Phantom 4 Pro+dronewith a 30 min flight time, 7 km control distance, 72 km/h flightspeed, 4K 60fps video resolution, 30 M sensors distance, Ob-stacle sensing 5 Directions, 6 Camera navigation system, maincamera specification (FOV) 84° 8.8 mm/24 mm (35 mm for-mat equivalent) f/2.8 - f/11 auto focus at 1 m−∞.  In additiona  smartphone  Samsung  S8  with  12  MP,  f/1.7,  26mm  (wide),1/2.55”, 1.4μm, dual pixel PDAF, OIS, back camera.Computation system:The reconstruction was computed onan Asus laptop with Intel®Core™i7 6700HQ Processor, In-tel®HM170 Chipset, NVIDIA®GeForce®GTX 1070 with8GB VRAM, 16GB DDR4 2133MHz SDRAM
++ Acquisition Devices:The hardware used is not particularlyhigh-end. The most exotic item is a DJI Phantom 4 Pro+dronewith a 30 min flight time, 7 km control distance, 72 km/h flightspeed, 4K 60fps video resolution, 30 M sensors distance, Ob-stacle sensing 5 Directions, 6 Camera navigation system, maincamera specification (FOV) 84° 8.8 mm/24 mm (35 mm for-mat equivalent) f/2.8 - f/11 auto focus at 1 m−∞.  In additiona  smartphone  Samsung  S8  with  12  MP,  f/1.7,  26mm  (wide),1/2.55”, 1.4μm, dual pixel PDAF, OIS, back camera.
++ Computation system:The reconstruction was computed onan Asus laptop with Intel®Core™i7 6700HQ Processor, In-tel®HM170 Chipset, NVIDIA®GeForce®GTX 1070 with8GB VRAM, 16GB DDR4 2133MHz SDRAM
 
 ## Software
 
