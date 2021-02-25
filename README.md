@@ -1,8 +1,8 @@
 # Remote 3D Face Reconstruction by Means of Autonomous Unmanned Aerial Vehicles
 
-## <img src="https://github.com/TadasBaltrusaitis/OpenFace/blob/master/imgs/au_sample.png" height="280" width="600" >
-   <img src="https://github.com/TadasBaltrusaitis/OpenFace/blob/master/imgs/au_sample.png" height="280" width="600" >
-   <img src="https://github.com/TadasBaltrusaitis/OpenFace/blob/master/imgs/au_sample.png" height="280" width="600" >
+## <img src="https://github.com/ldema/Remote3D/blob/main/imgs/Subject04_1k.png" width= 25% height=25% >
+   <img src="https://github.com/ldema/Remote3D/blob/main/imgs/Subject04_4k.png" width= 25% height=25% >
+   <img src="https://github.com/ldema/Remote3D/blob/main/imgs/Subject04_halfbody.png" width= 25% height=25% >
    <img src="https://github.com/ldema/Remote3D/blob/main/imgs/FigDroneSimulator.png" width= 25% height=25% >
 
 ## Abstract
