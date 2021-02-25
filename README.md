@@ -36,4 +36,8 @@ The following is a [BibTeX](http://www.bibtex.org/) and plaintext reference for 
   institution={Dept. of Computer Science, University of Salerno, Salerno, Italy},
 }
 ```
-# License
+# Copyright
+
+Copyright can be found in the Copyright.txt
+
+You have to respect Google  Mobile  Vision  API, DJI Mobile SDK, and 3DF ZEPHYR licenses.
