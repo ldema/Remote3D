@@ -7,6 +7,10 @@ UAV, Biometrics, Autonomous Flight, 3D Face Reconstruction, Human Computer Inter
 
 # Prerequisites
 
+## Hardware
+
+## Software
+
 # Citations
 
 Please cite Remote3D in your publications if it helps your research.
