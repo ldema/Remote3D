@@ -36,6 +36,15 @@ https://doi.org/10.1016/j.patrec.2021.04.006
   year={2021},
   institution={Dept. of Computer Science, University of Salerno, Salerno, Italy},
 }
+@article{ABATE2021,
+  title = {Remote 3D Face Reconstruction by Means of Autonomous Unmanned Aerial Vehicles},
+  journal = {Pattern Recognition Letters},
+  year = {2021},
+  issn = {0167-8655},
+  doi = {https://doi.org/10.1016/j.patrec.2021.04.006},
+  url = {https://www.sciencedirect.com/science/article/pii/S0167865521001367},
+  author = {Andrea F. Abate and Luigi {De Maio} and Riccardo Distasi and Fabio Narducci},
+}
 ```
 # Copyright
 
