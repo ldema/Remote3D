@@ -27,6 +27,7 @@ UAV, Biometrics, Autonomous Flight, 3D Face Reconstruction, Human Computer Inter
 Please cite Remote3D in your publications if it helps your research.
 The following is a [BibTeX](http://www.bibtex.org/) and plaintext reference for our
 [paper](http://).
+https://doi.org/10.1016/j.patrec.2021.04.006
 
 ```
 @article{Remote3D2021,
