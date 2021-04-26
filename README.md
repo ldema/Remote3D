@@ -30,12 +30,6 @@ The following is a [BibTeX](http://www.bibtex.org/) and plaintext reference for 
 https://doi.org/10.1016/j.patrec.2021.04.006
 
 ```
-@article{Remote3D2021,
-  title={Remote 3D Face Reconstruction by Means of Autonomous Unmanned Aerial Vehicles},
-  author={Andrea F. Abate, Luigi De Maio, Riccardo Distasi, Fabio Narducci},
-  year={2021},
-  institution={Dept. of Computer Science, University of Salerno, Salerno, Italy},
-}
 @article{ABATE2021,
   title = {Remote 3D Face Reconstruction by Means of Autonomous Unmanned Aerial Vehicles},
   journal = {Pattern Recognition Letters},
